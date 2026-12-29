@@ -31,7 +31,7 @@ export interface GetMappedRangeError {
  * 
  * ## `"mirror-repeat"`
  */
-export type GpuAddressMode = 'clamp-to-edge' | 'repeat' | 'mirror-repeat';
+export type GpuAddressMode = "clamp-to-edge" | "repeat" | "mirror-repeat";
 /**
  * # Variants
  * 
@@ -69,7 +69,7 @@ export type GpuAddressMode = 'clamp-to-edge' | 'repeat' | 'mirror-repeat';
  * 
  * ## `"one-minus-src1-alpha"`
  */
-export type GpuBlendFactor = 'zero' | 'one' | 'src' | 'one-minus-src' | 'src-alpha' | 'one-minus-src-alpha' | 'dst' | 'one-minus-dst' | 'dst-alpha' | 'one-minus-dst-alpha' | 'src-alpha-saturated' | 'constant' | 'one-minus-constant' | 'src1' | 'one-minus-src1' | 'src1-alpha' | 'one-minus-src1-alpha';
+export type GpuBlendFactor = "zero" | "one" | "src" | "one-minus-src" | "src-alpha" | "one-minus-src-alpha" | "dst" | "one-minus-dst" | "dst-alpha" | "one-minus-dst-alpha" | "src-alpha-saturated" | "constant" | "one-minus-constant" | "src1" | "one-minus-src1" | "src1-alpha" | "one-minus-src1-alpha";
 /**
  * # Variants
  * 
@@ -83,7 +83,7 @@ export type GpuBlendFactor = 'zero' | 'one' | 'src' | 'one-minus-src' | 'src-alp
  * 
  * ## `"max"`
  */
-export type GpuBlendOperation = 'add' | 'subtract' | 'reverse-subtract' | 'min' | 'max';
+export type GpuBlendOperation = "add" | "subtract" | "reverse-subtract" | "min" | "max";
 export interface GpuBlendComponent {
   operation?: GpuBlendOperation,
   srcFactor?: GpuBlendFactor,
@@ -102,7 +102,7 @@ export interface GpuBlendState {
  * 
  * ## `"read-only-storage"`
  */
-export type GpuBufferBindingType = 'uniform' | 'storage' | 'read-only-storage';
+export type GpuBufferBindingType = "uniform" | "storage" | "read-only-storage";
 export type GpuBufferDynamicOffset = number;
 /**
  * # Variants
@@ -113,7 +113,7 @@ export type GpuBufferDynamicOffset = number;
  * 
  * ## `"mapped"`
  */
-export type GpuBufferMapState = 'unmapped' | 'pending' | 'mapped';
+export type GpuBufferMapState = "unmapped" | "pending" | "mapped";
 export interface GpuBufferUsage {
   mapRead?: boolean,
   mapWrite?: boolean,
@@ -133,7 +133,7 @@ export interface GpuBufferUsage {
  * 
  * ## `"premultiplied"`
  */
-export type GpuCanvasAlphaMode = 'opaque' | 'premultiplied';
+export type GpuCanvasAlphaMode = "opaque" | "premultiplied";
 /**
  * # Variants
  * 
@@ -141,7 +141,7 @@ export type GpuCanvasAlphaMode = 'opaque' | 'premultiplied';
  * 
  * ## `"extended"`
  */
-export type GpuCanvasToneMappingMode = 'standard' | 'extended';
+export type GpuCanvasToneMappingMode = "standard" | "extended";
 export interface GpuCanvasToneMapping {
   mode?: GpuCanvasToneMappingMode,
 }
@@ -183,7 +183,7 @@ export interface GpuCommandEncoderDescriptor {
  * 
  * ## `"always"`
  */
-export type GpuCompareFunction = 'never' | 'less' | 'equal' | 'less-equal' | 'greater' | 'not-equal' | 'greater-equal' | 'always';
+export type GpuCompareFunction = "never" | "less" | "equal" | "less-equal" | "greater" | "not-equal" | "greater-equal" | "always";
 /**
  * # Variants
  * 
@@ -193,7 +193,7 @@ export type GpuCompareFunction = 'never' | 'less' | 'equal' | 'less-equal' | 'gr
  * 
  * ## `"info"`
  */
-export type GpuCompilationMessageType = 'error' | 'warning' | 'info';
+export type GpuCompilationMessageType = "error" | "warning" | "info";
 /**
  * # Variants
  * 
@@ -203,7 +203,7 @@ export type GpuCompilationMessageType = 'error' | 'warning' | 'info';
  * 
  * ## `"back"`
  */
-export type GpuCullMode = 'none' | 'front' | 'back';
+export type GpuCullMode = "none" | "front" | "back";
 export type GpuDepthBias = number;
 /**
  * # Variants
@@ -212,7 +212,7 @@ export type GpuDepthBias = number;
  * 
  * ## `"destroyed"`
  */
-export type GpuDeviceLostReason = 'unknown' | 'destroyed';
+export type GpuDeviceLostReason = "unknown" | "destroyed";
 /**
  * # Variants
  * 
@@ -222,7 +222,7 @@ export type GpuDeviceLostReason = 'unknown' | 'destroyed';
  * 
  * ## `"internal"`
  */
-export type GpuErrorFilter = 'validation' | 'out-of-memory' | 'internal';
+export type GpuErrorFilter = "validation" | "out-of-memory" | "internal";
 export type GpuErrorKind = GpuErrorKindValidationError | GpuErrorKindOutOfMemoryError | GpuErrorKindInternalError;
 export interface GpuErrorKindValidationError {
   tag: 'validation-error',
@@ -280,7 +280,7 @@ export interface GpuErrorKindInternalError {
  * 
  * ## `"texture-component-swizzle"`
  */
-export type GpuFeatureName = 'core-features-and-limits' | 'depth-clip-control' | 'depth32float-stencil8' | 'texture-compression-bc' | 'texture-compression-bc-sliced3d' | 'texture-compression-etc2' | 'texture-compression-astc' | 'texture-compression-astc-sliced3d' | 'timestamp-query' | 'indirect-first-instance' | 'shader-f16' | 'rg11b10ufloat-renderable' | 'bgra8unorm-storage' | 'float32-filterable' | 'float32-blendable' | 'clip-distances' | 'dual-source-blending' | 'subgroups' | 'texture-formats-tier1' | 'texture-formats-tier2' | 'primitive-index' | 'texture-component-swizzle';
+export type GpuFeatureName = "core-features-and-limits" | "depth-clip-control" | "depth32float-stencil8" | "texture-compression-bc" | "texture-compression-bc-sliced3d" | "texture-compression-etc2" | "texture-compression-astc" | "texture-compression-astc-sliced3d" | "timestamp-query" | "indirect-first-instance" | "shader-f16" | "rg11b10ufloat-renderable" | "bgra8unorm-storage" | "float32-filterable" | "float32-blendable" | "clip-distances" | "dual-source-blending" | "subgroups" | "texture-formats-tier1" | "texture-formats-tier2" | "primitive-index" | "texture-component-swizzle";
 /**
  * # Variants
  * 
@@ -288,7 +288,7 @@ export type GpuFeatureName = 'core-features-and-limits' | 'depth-clip-control' |
  * 
  * ## `"linear"`
  */
-export type GpuFilterMode = 'nearest' | 'linear';
+export type GpuFilterMode = "nearest" | "linear";
 /**
  * # Variants
  * 
@@ -296,7 +296,7 @@ export type GpuFilterMode = 'nearest' | 'linear';
  * 
  * ## `"cw"`
  */
-export type GpuFrontFace = 'ccw' | 'cw';
+export type GpuFrontFace = "ccw" | "cw";
 /**
  * # Variants
  * 
@@ -304,7 +304,7 @@ export type GpuFrontFace = 'ccw' | 'cw';
  * 
  * ## `"uint32"`
  */
-export type GpuIndexFormat = 'uint16' | 'uint32';
+export type GpuIndexFormat = "uint16" | "uint32";
 export type GpuIndex32 = number;
 export type GpuIntegerCoordinate = number;
 export interface GpuExtent3D {
@@ -320,7 +320,7 @@ export type GpuIntegerCoordinateOut = number;
  * 
  * ## `"clear"`
  */
-export type GpuLoadOp = 'load' | 'clear';
+export type GpuLoadOp = "load" | "clear";
 export interface GpuMapMode {
   read?: boolean,
   write?: boolean,
@@ -332,7 +332,7 @@ export interface GpuMapMode {
  * 
  * ## `"linear"`
  */
-export type GpuMipmapFilterMode = 'nearest' | 'linear';
+export type GpuMipmapFilterMode = "nearest" | "linear";
 export interface GpuOrigin3D {
   x?: GpuIntegerCoordinate,
   y?: GpuIntegerCoordinate,
@@ -346,7 +346,7 @@ export type GpuPipelineConstantValue = number;
  * 
  * ## `"internal"`
  */
-export type GpuPipelineErrorReason = 'validation' | 'internal';
+export type GpuPipelineErrorReason = "validation" | "internal";
 export type CreatePipelineErrorKind = CreatePipelineErrorKindGpuPipelineError;
 export interface CreatePipelineErrorKindGpuPipelineError {
   tag: 'gpu-pipeline-error',
@@ -371,7 +371,7 @@ export interface GpuLayoutModeAuto {
  * 
  * ## `"high-performance"`
  */
-export type GpuPowerPreference = 'low-power' | 'high-performance';
+export type GpuPowerPreference = "low-power" | "high-performance";
 /**
  * # Variants
  * 
@@ -385,7 +385,7 @@ export type GpuPowerPreference = 'low-power' | 'high-performance';
  * 
  * ## `"triangle-strip"`
  */
-export type GpuPrimitiveTopology = 'point-list' | 'line-list' | 'line-strip' | 'triangle-list' | 'triangle-strip';
+export type GpuPrimitiveTopology = "point-list" | "line-list" | "line-strip" | "triangle-list" | "triangle-strip";
 export interface GpuPrimitiveState {
   topology?: GpuPrimitiveTopology,
   stripIndexFormat?: GpuIndexFormat,
@@ -400,7 +400,7 @@ export interface GpuPrimitiveState {
  * 
  * ## `"timestamp"`
  */
-export type GpuQueryType = 'occlusion' | 'timestamp';
+export type GpuQueryType = "occlusion" | "timestamp";
 export interface GpuQueueDescriptor {
   label?: string,
 }
@@ -423,7 +423,7 @@ export type GpuSampleMask = number;
  * 
  * ## `"comparison"`
  */
-export type GpuSamplerBindingType = 'filtering' | 'non-filtering' | 'comparison';
+export type GpuSamplerBindingType = "filtering" | "non-filtering" | "comparison";
 export interface GpuSamplerBindingLayout {
   type?: GpuSamplerBindingType,
 }
@@ -523,7 +523,7 @@ export type GpuSize64Out = bigint;
  * 
  * ## `"decrement-wrap"`
  */
-export type GpuStencilOperation = 'keep' | 'zero' | 'replace' | 'invert' | 'increment-clamp' | 'decrement-clamp' | 'increment-wrap' | 'decrement-wrap';
+export type GpuStencilOperation = "keep" | "zero" | "replace" | "invert" | "increment-clamp" | "decrement-clamp" | "increment-wrap" | "decrement-wrap";
 export interface GpuStencilFaceState {
   compare?: GpuCompareFunction,
   failOp?: GpuStencilOperation,
@@ -540,7 +540,7 @@ export type GpuStencilValue = number;
  * 
  * ## `"read-write"`
  */
-export type GpuStorageTextureAccess = 'write-only' | 'read-only' | 'read-write';
+export type GpuStorageTextureAccess = "write-only" | "read-only" | "read-write";
 /**
  * # Variants
  * 
@@ -548,7 +548,7 @@ export type GpuStorageTextureAccess = 'write-only' | 'read-only' | 'read-write';
  * 
  * ## `"discard"`
  */
-export type GpuStoreOp = 'store' | 'discard';
+export type GpuStoreOp = "store" | "discard";
 export interface GpuTexelCopyBufferInfo {
   buffer: GpuBuffer,
   offset?: GpuSize64,
@@ -569,7 +569,7 @@ export interface GpuTexelCopyBufferLayout {
  * 
  * ## `"depth-only"`
  */
-export type GpuTextureAspect = 'all' | 'stencil-only' | 'depth-only';
+export type GpuTextureAspect = "all" | "stencil-only" | "depth-only";
 export interface GpuTexelCopyTextureInfo {
   texture: GpuTexture,
   mipLevel?: GpuIntegerCoordinate,
@@ -585,7 +585,7 @@ export interface GpuTexelCopyTextureInfo {
  * 
  * ## `"d3"`
  */
-export type GpuTextureDimension = 'd1' | 'd2' | 'd3';
+export type GpuTextureDimension = "d1" | "d2" | "d3";
 /**
  * # Variants
  * 
@@ -791,7 +791,7 @@ export type GpuTextureDimension = 'd1' | 'd2' | 'd3';
  * 
  * ## `"astc12x12-unorm-srgb"`
  */
-export type GpuTextureFormat = 'r8unorm' | 'r8snorm' | 'r8uint' | 'r8sint' | 'r16unorm' | 'r16snorm' | 'r16uint' | 'r16sint' | 'r16float' | 'rg8unorm' | 'rg8snorm' | 'rg8uint' | 'rg8sint' | 'r32uint' | 'r32sint' | 'r32float' | 'rg16unorm' | 'rg16snorm' | 'rg16uint' | 'rg16sint' | 'rg16float' | 'rgba8unorm' | 'rgba8unorm-srgb' | 'rgba8snorm' | 'rgba8uint' | 'rgba8sint' | 'bgra8unorm' | 'bgra8unorm-srgb' | 'rgb9e5ufloat' | 'rgb10a2uint' | 'rgb10a2unorm' | 'rg11b10ufloat' | 'rg32uint' | 'rg32sint' | 'rg32float' | 'rgba16unorm' | 'rgba16snorm' | 'rgba16uint' | 'rgba16sint' | 'rgba16float' | 'rgba32uint' | 'rgba32sint' | 'rgba32float' | 'stencil8' | 'depth16unorm' | 'depth24plus' | 'depth24plus-stencil8' | 'depth32float' | 'depth32float-stencil8' | 'bc1-rgba-unorm' | 'bc1-rgba-unorm-srgb' | 'bc2-rgba-unorm' | 'bc2-rgba-unorm-srgb' | 'bc3-rgba-unorm' | 'bc3-rgba-unorm-srgb' | 'bc4-r-unorm' | 'bc4-r-snorm' | 'bc5-rg-unorm' | 'bc5-rg-snorm' | 'bc6h-rgb-ufloat' | 'bc6h-rgb-float' | 'bc7-rgba-unorm' | 'bc7-rgba-unorm-srgb' | 'etc2-rgb8unorm' | 'etc2-rgb8unorm-srgb' | 'etc2-rgb8a1unorm' | 'etc2-rgb8a1unorm-srgb' | 'etc2-rgba8unorm' | 'etc2-rgba8unorm-srgb' | 'eac-r11unorm' | 'eac-r11snorm' | 'eac-rg11unorm' | 'eac-rg11snorm' | 'astc4x4-unorm' | 'astc4x4-unorm-srgb' | 'astc5x4-unorm' | 'astc5x4-unorm-srgb' | 'astc5x5-unorm' | 'astc5x5-unorm-srgb' | 'astc6x5-unorm' | 'astc6x5-unorm-srgb' | 'astc6x6-unorm' | 'astc6x6-unorm-srgb' | 'astc8x5-unorm' | 'astc8x5-unorm-srgb' | 'astc8x6-unorm' | 'astc8x6-unorm-srgb' | 'astc8x8-unorm' | 'astc8x8-unorm-srgb' | 'astc10x5-unorm' | 'astc10x5-unorm-srgb' | 'astc10x6-unorm' | 'astc10x6-unorm-srgb' | 'astc10x8-unorm' | 'astc10x8-unorm-srgb' | 'astc10x10-unorm' | 'astc10x10-unorm-srgb' | 'astc12x10-unorm' | 'astc12x10-unorm-srgb' | 'astc12x12-unorm' | 'astc12x12-unorm-srgb';
+export type GpuTextureFormat = "r8unorm" | "r8snorm" | "r8uint" | "r8sint" | "r16unorm" | "r16snorm" | "r16uint" | "r16sint" | "r16float" | "rg8unorm" | "rg8snorm" | "rg8uint" | "rg8sint" | "r32uint" | "r32sint" | "r32float" | "rg16unorm" | "rg16snorm" | "rg16uint" | "rg16sint" | "rg16float" | "rgba8unorm" | "rgba8unorm-srgb" | "rgba8snorm" | "rgba8uint" | "rgba8sint" | "bgra8unorm" | "bgra8unorm-srgb" | "rgb9e5ufloat" | "rgb10a2uint" | "rgb10a2unorm" | "rg11b10ufloat" | "rg32uint" | "rg32sint" | "rg32float" | "rgba16unorm" | "rgba16snorm" | "rgba16uint" | "rgba16sint" | "rgba16float" | "rgba32uint" | "rgba32sint" | "rgba32float" | "stencil8" | "depth16unorm" | "depth24plus" | "depth24plus-stencil8" | "depth32float" | "depth32float-stencil8" | "bc1-rgba-unorm" | "bc1-rgba-unorm-srgb" | "bc2-rgba-unorm" | "bc2-rgba-unorm-srgb" | "bc3-rgba-unorm" | "bc3-rgba-unorm-srgb" | "bc4-r-unorm" | "bc4-r-snorm" | "bc5-rg-unorm" | "bc5-rg-snorm" | "bc6h-rgb-ufloat" | "bc6h-rgb-float" | "bc7-rgba-unorm" | "bc7-rgba-unorm-srgb" | "etc2-rgb8unorm" | "etc2-rgb8unorm-srgb" | "etc2-rgb8a1unorm" | "etc2-rgb8a1unorm-srgb" | "etc2-rgba8unorm" | "etc2-rgba8unorm-srgb" | "eac-r11unorm" | "eac-r11snorm" | "eac-rg11unorm" | "eac-rg11snorm" | "astc4x4-unorm" | "astc4x4-unorm-srgb" | "astc5x4-unorm" | "astc5x4-unorm-srgb" | "astc5x5-unorm" | "astc5x5-unorm-srgb" | "astc6x5-unorm" | "astc6x5-unorm-srgb" | "astc6x6-unorm" | "astc6x6-unorm-srgb" | "astc8x5-unorm" | "astc8x5-unorm-srgb" | "astc8x6-unorm" | "astc8x6-unorm-srgb" | "astc8x8-unorm" | "astc8x8-unorm-srgb" | "astc10x5-unorm" | "astc10x5-unorm-srgb" | "astc10x6-unorm" | "astc10x6-unorm-srgb" | "astc10x8-unorm" | "astc10x8-unorm-srgb" | "astc10x10-unorm" | "astc10x10-unorm-srgb" | "astc12x10-unorm" | "astc12x10-unorm-srgb" | "astc12x12-unorm" | "astc12x12-unorm-srgb";
 export interface GpuColorTargetState {
   format: GpuTextureFormat,
   blend?: GpuBlendState,
@@ -830,7 +830,7 @@ export interface GpuRenderBundleEncoderDescriptor {
  * 
  * ## `"uint"`
  */
-export type GpuTextureSampleType = 'float' | 'unfilterable-float' | 'depth' | 'sint' | 'uint';
+export type GpuTextureSampleType = "float" | "unfilterable-float" | "depth" | "sint" | "uint";
 export interface GpuTextureUsage {
   copySrc?: boolean,
   copyDst?: boolean,
@@ -911,7 +911,7 @@ export interface GpuRenderPassDescriptor {
  * 
  * ## `"d3"`
  */
-export type GpuTextureViewDimension = 'd1' | 'd2' | 'd2-array' | 'cube' | 'cube-array' | 'd3';
+export type GpuTextureViewDimension = "d1" | "d2" | "d2-array" | "cube" | "cube-array" | "d3";
 export interface GpuStorageTextureBindingLayout {
   access?: GpuStorageTextureAccess,
   format: GpuTextureFormat,
@@ -1042,7 +1042,7 @@ export interface GpuTextureViewDescriptor {
  * 
  * ## `"unorm8x4-bgra"`
  */
-export type GpuVertexFormat = 'uint8' | 'uint8x2' | 'uint8x4' | 'sint8' | 'sint8x2' | 'sint8x4' | 'unorm8' | 'unorm8x2' | 'unorm8x4' | 'snorm8' | 'snorm8x2' | 'snorm8x4' | 'uint16' | 'uint16x2' | 'uint16x4' | 'sint16' | 'sint16x2' | 'sint16x4' | 'unorm16' | 'unorm16x2' | 'unorm16x4' | 'snorm16' | 'snorm16x2' | 'snorm16x4' | 'float16' | 'float16x2' | 'float16x4' | 'float32' | 'float32x2' | 'float32x3' | 'float32x4' | 'uint32' | 'uint32x2' | 'uint32x3' | 'uint32x4' | 'sint32' | 'sint32x2' | 'sint32x3' | 'sint32x4' | 'unorm1010102' | 'unorm8x4-bgra';
+export type GpuVertexFormat = "uint8" | "uint8x2" | "uint8x4" | "sint8" | "sint8x2" | "sint8x4" | "unorm8" | "unorm8x2" | "unorm8x4" | "snorm8" | "snorm8x2" | "snorm8x4" | "uint16" | "uint16x2" | "uint16x4" | "sint16" | "sint16x2" | "sint16x4" | "unorm16" | "unorm16x2" | "unorm16x4" | "snorm16" | "snorm16x2" | "snorm16x4" | "float16" | "float16x2" | "float16x4" | "float32" | "float32x2" | "float32x3" | "float32x4" | "uint32" | "uint32x2" | "uint32x3" | "uint32x4" | "sint32" | "sint32x2" | "sint32x3" | "sint32x4" | "unorm1010102" | "unorm8x4-bgra";
 export interface GpuVertexAttribute {
   format: GpuVertexFormat,
   offset: GpuSize64,
@@ -1055,7 +1055,7 @@ export interface GpuVertexAttribute {
  * 
  * ## `"instance"`
  */
-export type GpuVertexStepMode = 'vertex' | 'instance';
+export type GpuVertexStepMode = "vertex" | "instance";
 export interface GpuVertexBufferLayout {
   arrayStride: GpuSize64,
   stepMode?: GpuVertexStepMode,
@@ -1090,7 +1090,7 @@ export interface PopErrorScopeError {
  * 
  * ## `"display-p3"`
  */
-export type PredefinedColorSpace = 'srgb' | 'display-p3';
+export type PredefinedColorSpace = "srgb" | "display-p3";
 export interface GpuCanvasConfiguration {
   device: GpuDevice,
   format: GpuTextureFormat,
@@ -1201,6 +1201,9 @@ export class GpuAdapter {
   features(): GpuSupportedFeatures;
   limits(): GpuSupportedLimits;
   info(): GpuAdapterInfo;
+  /**
+  * @throws {RequestDeviceError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   requestDevice(descriptor: GpuDeviceDescriptor | undefined): Promise<GpuDevice>;
 }
 
@@ -1244,12 +1247,24 @@ export class GpuBuffer {
   size(): GpuSize64Out;
   usage(): GpuBufferUsage;
   mapState(): GpuBufferMapState;
+  /**
+  * @throws {MapAsyncError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   mapAsync(mode: GpuMapMode, offset: GpuSize64 | undefined, size: GpuSize64 | undefined): Promise<void>;
+  /**
+  * @throws {GetMappedRangeError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   getMappedRangeGetWithCopy(offset: GpuSize64 | undefined, size: GpuSize64 | undefined): Uint8Array;
+  /**
+  * @throws {UnmapError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   unmap(): void;
   destroy(): void;
   label(): string;
   setLabel(label: string): void;
+  /**
+  * @throws {GetMappedRangeError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   getMappedRangeSetWithCopy(data: Uint8Array, offset: GpuSize64 | undefined, size: GpuSize64 | undefined): void;
 }
 
@@ -1329,6 +1344,9 @@ export class GpuComputePassEncoder {
   pushDebugGroup(groupLabel: string): void;
   popDebugGroup(): void;
   insertDebugMarker(markerLabel: string): void;
+  /**
+  * @throws {SetBindGroupError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   setBindGroup(index: GpuIndex32, bindGroup: GpuBindGroup | undefined, dynamicOffsetsData: Uint32Array | undefined, dynamicOffsetsDataStart: GpuSize64 | undefined, dynamicOffsetsDataLength: GpuSize32 | undefined): void;
   setImmediates(rangeOffset: GpuSize32, data: Uint8Array, dataOffset: GpuSize64 | undefined, dataSize: GpuSize64 | undefined): void;
 }
@@ -1362,15 +1380,27 @@ export class GpuDevice {
   createShaderModule(descriptor: GpuShaderModuleDescriptor): GpuShaderModule;
   createComputePipeline(descriptor: GpuComputePipelineDescriptor): GpuComputePipeline;
   createRenderPipeline(descriptor: GpuRenderPipelineDescriptor): GpuRenderPipeline;
+  /**
+  * @throws {CreatePipelineError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   createComputePipelineAsync(descriptor: GpuComputePipelineDescriptor): Promise<GpuComputePipeline>;
+  /**
+  * @throws {CreatePipelineError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   createRenderPipelineAsync(descriptor: GpuRenderPipelineDescriptor): Promise<GpuRenderPipeline>;
   createCommandEncoder(descriptor: GpuCommandEncoderDescriptor | undefined): GpuCommandEncoder;
   createRenderBundleEncoder(descriptor: GpuRenderBundleEncoderDescriptor): GpuRenderBundleEncoder;
+  /**
+  * @throws {CreateQuerySetError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   createQuerySet(descriptor: GpuQuerySetDescriptor): GpuQuerySet;
   label(): string;
   setLabel(label: string): void;
-  lost(): PromiseLike<GpuDeviceLostInfo>;
+  lost(): PromiseLike<GpuDeviceLostInfo> & { [Symbol.dispose]?(): void };
   pushErrorScope(filter: GpuErrorFilter): void;
+  /**
+  * @throws {PopErrorScopeError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   popErrorScope(): Promise<GpuError | undefined>;
   onUncapturedError(): AsyncIterable<GpuError>;
 }
@@ -1421,6 +1451,9 @@ export class GpuQueue {
   private constructor();
   submit(commandBuffers: Array<GpuCommandBuffer>): void;
   onSubmittedWorkDone(): Promise<void>;
+  /**
+  * @throws {WriteBufferError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   writeBufferWithCopy(buffer: GpuBuffer, bufferOffset: GpuSize64, data: Uint8Array, dataOffset: GpuSize64 | undefined, size: GpuSize64 | undefined): void;
   writeTextureWithCopy(destination: GpuTexelCopyTextureInfo, data: Uint8Array, dataLayout: GpuTexelCopyBufferLayout, size: GpuExtent3D): void;
   label(): string;
@@ -1447,6 +1480,9 @@ export class GpuRenderBundleEncoder {
   pushDebugGroup(groupLabel: string): void;
   popDebugGroup(): void;
   insertDebugMarker(markerLabel: string): void;
+  /**
+  * @throws {SetBindGroupError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   setBindGroup(index: GpuIndex32, bindGroup: GpuBindGroup | undefined, dynamicOffsetsData: Uint32Array | undefined, dynamicOffsetsDataStart: GpuSize64 | undefined, dynamicOffsetsDataLength: GpuSize32 | undefined): void;
   setImmediates(rangeOffset: GpuSize32, data: Uint8Array, dataOffset: GpuSize64 | undefined, dataSize: GpuSize64 | undefined): void;
   setPipeline(pipeline: GpuRenderPipeline): void;
@@ -1476,6 +1512,9 @@ export class GpuRenderPassEncoder {
   pushDebugGroup(groupLabel: string): void;
   popDebugGroup(): void;
   insertDebugMarker(markerLabel: string): void;
+  /**
+  * @throws {SetBindGroupError} To return the error of the result, throw it, or an `Error` that has it as its `payload`.
+  */
   setBindGroup(index: GpuIndex32, bindGroup: GpuBindGroup | undefined, dynamicOffsetsData: Uint32Array | undefined, dynamicOffsetsDataStart: GpuSize64 | undefined, dynamicOffsetsDataLength: GpuSize32 | undefined): void;
   setImmediates(rangeOffset: GpuSize32, data: Uint8Array, dataOffset: GpuSize64 | undefined, dataSize: GpuSize64 | undefined): void;
   setPipeline(pipeline: GpuRenderPipeline): void;
